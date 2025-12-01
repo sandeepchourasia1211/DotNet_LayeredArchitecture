@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOL", "BOL\BOL.csproj", "{E
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{93D09FD5-E803-42E5-B9DE-7737E91D2A94}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinUI", "WinUI\WinUI.csproj", "{6CA016E6-E609-4296-BDC6-1094C80F5CA0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{93D09FD5-E803-42E5-B9DE-7737E91D2A94}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{93D09FD5-E803-42E5-B9DE-7737E91D2A94}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{93D09FD5-E803-42E5-B9DE-7737E91D2A94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CA016E6-E609-4296-BDC6-1094C80F5CA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CA016E6-E609-4296-BDC6-1094C80F5CA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CA016E6-E609-4296-BDC6-1094C80F5CA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CA016E6-E609-4296-BDC6-1094C80F5CA0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
